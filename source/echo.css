@@ -1,0 +1,891 @@
+/* A second ink colour distinguishes optional passages from mandatory dialogue. */
+#front #echoPlay {
+  color: #bfe7f7;
+}
+#front #echoPlay::before {
+  content: '✧';
+  color: #a6e3ff;
+}
+#page:has(.echoDeck) > p {
+  margin: 0.6em 0 1.1em;
+  font-size: 14px;
+}
+section:has(.echoDeck) {
+  width: min(780px, 96vw);
+}
+.echoDeck {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(10px, 2vw, 30px);
+  text-align: left;
+}
+#page .echoDeck small {
+  font-size: 0.7em;
+  padding: 0;
+  margin: 0 0 0.7em 0;
+}
+.echoDeck button {
+  width: 100%;
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  border-width: 0 0 1px;
+  border-color: #e9ce9333;
+  background: linear-gradient(90deg, #af805216, transparent);
+}
+.echoDeck div + div button {
+  background: linear-gradient(90deg, #42748b25, transparent);
+}
+.echoDeck button:hover,
+.echoDeck button:focus-visible {
+  background: #7facc534;
+}
+.echoDeck button strong {
+  font: normal clamp(16px, 1.55vw, 20px) Georgia;
+  color: #ffe5ba;
+}
+.echoDeck div + div strong {
+  color: #caf2ff;
+}
+.echoDeck button span {
+  font-size: 12px;
+  color: #a4bdce;
+  margin-top: 2px;
+}
+.glyphMedal {
+  margin: 18px auto;
+  width: 85px;
+  height: 85px;
+  display: grid;
+  place-items: center;
+  color: #f9dda2;
+  border-radius: 50%;
+  border: 1px solid #d3a56475;
+  box-shadow:
+    0 0 0 5px #a578411f,
+    0 0 44px #ffcb6120,
+    inset 0 0 27px #a9752722;
+}
+.glyphMedal svg {
+  width: 46px;
+  height: 46px;
+  filter: drop-shadow(0 0 5px #ffb758a1);
+}
+#page p.minor {
+  font-size: 13px;
+  color: #98bacd;
+}
+#page:has(#desk) > h2 {
+  margin: 6px auto 9px;
+}
+section:has(#desk) {
+  width: min(660px, 95vw);
+  padding: 22px;
+}
+#desk {
+  display: block;
+  width: 100%;
+  aspect-ratio: 13/8;
+  height: auto;
+  touch-action: none;
+  border: 1px solid #b2966659;
+  cursor: crosshair;
+  box-shadow: inset 0 0 24px #040814;
+}
+.folio p {
+  font-size: 14px;
+  margin: 8px 0;
+}
+#inkResult {
+  font-size: 14px;
+  min-height: 1.5em;
+  color: #9fdbee;
+  margin: 7px 0 11px;
+}
+#glyphs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+}
+#glyphs :is(button, span) {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 5px 8px;
+  min-width: 58px;
+  background: #0b152352;
+  border: 1px solid #779bae38;
+}
+#glyphs svg {
+  width: 30px;
+  height: 30px;
+  stroke-linecap: round;
+  color: #aac7dc;
+}
+#glyphs em {
+  font: 12px system-ui;
+  color: #d3e2ed;
+}
+#glyphs .inscribed svg {
+  color: #84edbc;
+}
+#glyphs :is(.active, [aria-pressed='true']) {
+  border-color: #ffda90;
+  background: #a0763726;
+}
+#glyphs :is(.active, [aria-pressed='true']) svg {
+  color: #ffd191;
+}
+#read {
+  display: block;
+  color: #ffdfb2;
+  font: italic 16px Georgia;
+  text-shadow: 0 1px 3px #000;
+  min-height: 1em;
+}
+#tell {
+  display: block;
+  background: var(--sigil);
+  box-shadow: 0 0 7px var(--sigil);
+  width: 55%;
+  margin: 5px auto;
+  height: 2px;
+}
+#taunt {
+  position: absolute;
+  left: 50%;
+  bottom: 18%;
+  transform: translateX(-50%);
+  max-width: 53%;
+  text-align: center;
+  font: italic clamp(14px, 1.5vw, 22px) Georgia;
+  color: #fff2dc;
+  background: linear-gradient(90deg, transparent, #020915cd 15% 85%, transparent);
+  padding: 7px 30px;
+}
+.report {
+  text-align: left;
+  padding: 14px;
+  border-top: 1px solid #efca894d;
+  margin-top: 10px;
+  background: #0002;
+}
+.report h3 {
+  color: #efca89;
+  font-size: 21px;
+}
+.report span {
+  font-size: 13px;
+}
+.report div {
+  display: grid;
+  grid-template-columns: 6em 1fr 35px;
+  gap: 8px;
+  align-items: center;
+  margin-top: 9px;
+  font-size: 13px;
+  text-transform: capitalize;
+}
+.report div i {
+  display: block;
+  height: 4px;
+  background: linear-gradient(to right, #f8daa3 var(--pct), #081626 var(--pct));
+}
+.report div b {
+  text-align: right;
+}
+@media (min-width: 750px) and (max-height: 710px), (orientation: landscape) and (max-height: 600px) {
+  section:has(#desk) {
+    width: min(948px, 97vw);
+    padding: 13px 22px;
+  }
+  .folio {
+    display: grid;
+    grid-template-columns: 38% 60%;
+    gap: 2%;
+    align-items: center;
+  }
+  #page:has(#desk) h2 {
+    font-size: 24px;
+    margin: 0 0 5px;
+  }
+  #page:has(.echoDeck) h2 {
+    font-size: 24px;
+    margin: 2px;
+  }
+  section:has(.echoDeck) {
+    padding: 14px 22px;
+  }
+  #page:has(.echoDeck) > p {
+    margin: 2px 0 6px;
+    font-size: 12px;
+  }
+  #page:has(.folio) > small,
+  #page:has(.echoDeck) > small {
+    display: none;
+  }
+  #page :is(.folio p, #inkResult) {
+    font-size: 12px;
+    line-height: 1.35;
+    margin: 4px 0;
+  }
+  #page:has(.folio, .echoDeck) .actions {
+    margin-top: 7px;
+  }
+  #page:has(.folio, .echoDeck) .actions button {
+    padding: 7px 12px;
+    font-size: 13px;
+  }
+  #glyphs :is(button, span) {
+    padding: 3px;
+    min-width: 49px;
+  }
+  #glyphs svg {
+    width: 23px;
+    height: 23px;
+  }
+  #glyphs em {
+    font-size: 10px;
+  }
+  #desk {
+    max-width: 98vh;
+    margin: auto;
+  }
+  .echoDeck button {
+    padding: 5px 10px;
+  }
+  .echoDeck button strong {
+    font-size: 16px;
+  }
+  #taunt {
+    bottom: 32%;
+    max-width: 46%;
+    padding: 4px 10px;
+  }
+  #read {
+    font-size: 13px;
+  }
+  .echoDeck button span {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  .echoDeck button {
+    padding: 9px 5px;
+  }
+  #page .echoDeck small {
+    letter-spacing: 0.1em;
+  }
+  .echoDeck button span {
+    font-size: 10px;
+  }
+  .touch #taunt {
+    bottom: 51%;
+    width: 80%;
+    max-width: 80%;
+  }
+}
+@media (max-height: 455px) and (orientation: landscape) {
+  #front button {
+    padding: 6px 8px;
+    font-size: 16px;
+  }
+  #front h1 {
+    margin: 2.4vh 0 3vh;
+    font-size: 11.5vh;
+  }
+  #front .brand {
+    font-size: 10px;
+  }
+  #front .brand .mark {
+    height: 21px;
+    width: 21px;
+  }
+  .glyphMedal {
+    width: 49px;
+    height: 49px;
+    margin: 5px auto;
+  }
+  .glyphMedal svg {
+    width: 32px;
+    height: 32px;
+  }
+  .echoDeck button {
+    padding: 4px 9px;
+  }
+  #trial {
+    max-width: 69%;
+    padding: 5px 12px;
+    top: 9%;
+    font-size: 13px;
+  }
+  #hud:has(#trial:not([hidden])) header {
+    display: none;
+  }
+}
+.echoDeck button {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 10px;
+}
+.echoDeck .kingArt {
+  width: 46px;
+  height: 46px;
+  flex: none;
+  display: block;
+  background-size: 300% 200%;
+  box-shadow: inset 0 0 0 1px #ffdf9b5e;
+}
+.echoDeck button svg {
+  margin: 0 6px;
+  width: 34px;
+  height: 34px;
+  color: #97d4ee;
+  flex: none;
+  filter: drop-shadow(0 0 7px #6bb9f562);
+}
+.echoDeck button div {
+  display: flex;
+  flex-direction: column;
+}
+#glyphs {
+  max-width: 100%;
+  margin: auto;
+}
+#glyphs:has(button) {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+section:has(.echoDeck) {
+  background: radial-gradient(ellipse at top, #1f374a, #0a1420 70%);
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  .echoDeck button {
+    padding: 3px 6px;
+    gap: 7px;
+  }
+  .echoDeck button svg,
+  .echoDeck .kingArt {
+    width: 22px;
+    height: 22px;
+  }
+  .echoDeck button strong {
+    font-size: 15px;
+  }
+  #glyphs:has(button) button {
+    padding: 3px 0;
+    gap: 1px;
+  }
+  #glyphs:has(button) svg {
+    height: 20px;
+    width: 20px;
+  }
+}
+@media (max-width: 540px) {
+  .echoDeck button {
+    flex-direction: column;
+    gap: 5px;
+    padding: 7px 5px;
+    text-align: center;
+  }
+  .echoDeck button svg,
+  .echoDeck .kingArt {
+    width: 32px;
+    height: 32px;
+  }
+}
+#boons {
+  display: grid;
+  gap: 7px;
+}
+#boons button {
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.6;
+}
+#boons b {
+  font: 19px Georgia;
+  margin-right: 10px;
+}
+.oathMarks {
+  display: flex;
+  gap: 5%;
+  justify-content: center;
+  color: var(--gold);
+}
+.oathMarks svg {
+  width: 29px;
+  height: 29px;
+}
+.oathMarks span {
+  opacity: 0.32;
+}
+.oathMarks span.lit {
+  opacity: 1;
+  filter: drop-shadow(0 0 5px #ffd69580);
+}
+section:has(.echoDeck) .actions button {
+  padding: 10px 13px;
+}
+@media (max-height: 465px) {
+  #page:has(.echoDeck) .actions button {
+    padding: 7px 8px;
+  }
+  #page:has(#boons) p {
+    font-size: 13px;
+    margin: 5px;
+  }
+  #page:has(#boons) h2 {
+    margin: 2px 0 8px;
+  }
+  #boons button {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+  #boons b {
+    font-size: 15px;
+  }
+  .oathMarks svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+#soar {
+  position: absolute;
+  left: 3.4%;
+  bottom: 6%;
+  border-radius: 50px;
+  padding: 10px 14px;
+  background: #0b1628e6;
+  color: #f0d7aa;
+}
+#soar[aria-pressed='true'] {
+  box-shadow: 0 0 25px #74f2fe77;
+  color: #a4f4ff;
+}
+.touch #soar {
+  bottom: 47%;
+  left: 5%;
+  padding: 8px;
+}
+.touch #soar span {
+  display: none;
+}
+#fieldNote {
+  position: absolute;
+  left: 50%;
+  bottom: 17%;
+  transform: translateX(-50%);
+  font: italic 19px Georgia;
+  padding: 8px 28px;
+  background: #081525d9;
+  color: #fee5bc;
+  text-align: center;
+}
+section:has(#openMap) {
+  width: min(940px, 96vw);
+  padding: 22px 32px;
+  background: linear-gradient(128deg, #172e40f7, #07101cfc);
+}
+#page:has(#openMap) h2 {
+  margin: 5px 0;
+  font-size: 32px;
+}
+#openMap {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 24px;
+  text-align: left;
+  align-items: center;
+}
+#openMap #bigMap {
+  width: min(100%, 63vh);
+  height: auto;
+  max-width: 100%;
+  margin: auto;
+  cursor: crosshair;
+  border: 1px solid #cfb57d59;
+  background: #091624;
+}
+#placeList {
+  height: min(34vh, 300px);
+  overflow: auto;
+  scrollbar-width: thin;
+  border-bottom: 1px solid #bdd9dd44;
+  padding: 0 2px;
+}
+#openMap button {
+  font: 14px system-ui;
+  padding: 8px 10px;
+  background: #08142188;
+}
+#openMap button:is(:hover, [aria-pressed='true']) {
+  background: #82602d57;
+  color: #fce3ad;
+  border-color: #ebc795;
+}
+#openMap #placeList button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 9px;
+  text-align: left;
+  border-width: 0 0 1px;
+  border-color: #dad5ad2c;
+}
+#placeList i {
+  width: 16px;
+  text-align: center;
+  font: 15px Georgia;
+}
+#placeList em {
+  margin-left: auto;
+  font: 12px system-ui;
+  color: #a2c7d6;
+}
+#chartFilters {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-bottom: 6px;
+}
+#siteDetail {
+  padding: 10px 0;
+  text-align: center;
+}
+#siteDetail strong {
+  font: 20px Georgia;
+  color: #ffdf9c;
+}
+#openMap #siteDetail small {
+  display: block;
+  margin: 5px 0 9px;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+#siteDetail button {
+  margin: 0 3px;
+  min-width: 36%;
+}
+#craftGear {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+#craftGear button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+}
+#craftGear button b {
+  font: 19px Georgia;
+  color: #f4d7a6;
+}
+@media (orientation: landscape) and (max-height: 570px) {
+  section:has(#openMap) {
+    width: min(94vw, 800px);
+    padding: 8px 27px;
+  }
+  #page:has(#openMap) > small {
+    display: none;
+  }
+  #page:has(#openMap) h2 {
+    font-size: 22px;
+    margin: 3px 0;
+  }
+  #openMap {
+    grid-template-columns: 0.94fr 1fr;
+    gap: 10px;
+  }
+  #openMap #bigMap {
+    width: min(71vh, 100%);
+  }
+  #openMap button {
+    font-size: 12px;
+    padding: 5px 7px;
+  }
+  #placeList {
+    height: 34vh;
+  }
+  #siteDetail {
+    padding: 5px 0;
+  }
+  #siteDetail strong {
+    font-size: 16px;
+  }
+  #page:has(#openMap) .actions {
+    margin-top: 4px;
+  }
+  #page:has(#openMap) .actions button {
+    font-size: 13px;
+    padding: 6px 11px;
+  }
+  #fieldNote {
+    font-size: 14px;
+    bottom: 24%;
+    max-width: 43%;
+    padding: 6px;
+  }
+}
+@media (orientation: portrait) and (max-width: 670px) {
+  #openMap {
+    display: block;
+  }
+  #openMap #bigMap {
+    width: min(100%, 39vh);
+    display: block;
+    margin: 0 auto 8px;
+  }
+  #placeList {
+    height: 18vh;
+  }
+  section:has(#openMap) {
+    padding: 16px;
+  }
+  #page:has(#openMap) h2 {
+    font-size: 22px;
+  }
+}
+#openMap #bigMap {
+  max-height: none;
+}
+body:has(#layer:not([hidden])) #toast {
+  display: none;
+}
+.flightLog > div {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 0.9fr;
+  padding: 8px 4px;
+  border-bottom: 1px solid #786d53;
+  font-size: 14px;
+}
+.flightLog em {
+  color: #efcd98;
+}
+
+/* Keep the reference beside Pause during an encounter, too. */
+nav #helpKeys {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 6px 13px;
+  font: 500 13px system-ui;
+  color: #ffe5b5;
+  border-color: #ddb472ac;
+  background: linear-gradient(145deg, #333033f5, #141c2bf5);
+}
+nav #helpKeys:is(:hover, :focus-visible) {
+  background: #614429;
+}
+#helpKeys kbd {
+  min-width: 19px;
+  padding: 1px 3px;
+  border-radius: 4px;
+  font: 600 11px system-ui;
+}
+.touch #helpKeys kbd {
+  display: none;
+}
+#quickGuide {
+  position: absolute;
+  bottom: max(4%, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+  width: max-content;
+  max-width: 78vw;
+  color: #f8f5ee;
+  background: linear-gradient(110deg, #081726e8, #101b29f2);
+  border-block: 1px solid #d6b3738c;
+  padding: 10px 18px;
+  box-shadow: 0 4px 22px #0207105c;
+  font: 13px system-ui;
+  border-radius: 3px;
+}
+#quickGuide span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+#quickGuide kbd {
+  font: 600 12px system-ui;
+  text-align: center;
+  border-radius: 4px;
+  background: #efca890b;
+  padding: 3px 5px;
+}
+.touch #quickGuide {
+  max-width: min(47vw, 350px);
+  left: 46%;
+  bottom: 3%;
+  gap: 5px 13px;
+  padding: 7px 10px;
+}
+.touch #quickGuide kbd {
+  border: none;
+  background: none;
+  padding: 0;
+}
+#hud:has(:is(#battle, #trial, #call):not([hidden])) #quickGuide,
+body:has(#layer:not([hidden])) #quickGuide {
+  display: none;
+}
+#inputGuide {
+  grid-template-columns: 1fr 1fr;
+}
+section:has(#inputGuide) {
+  width: min(740px, 95vw);
+  padding: 25px 32px;
+}
+#keyRows {
+  gap: 5px 12px;
+}
+#keyRows div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+#keyRows span {
+  text-align: right;
+}
+#keyRows b {
+  font-weight: 550;
+}
+#deviceHint,
+#swordTips {
+  font-size: 13px;
+  margin: 10px 0;
+  color: #e0ecfa;
+}
+#swordTips summary {
+  cursor: pointer;
+  color: var(--gold);
+  padding: 5px 0;
+}
+#swordTips p {
+  margin: 5px auto;
+}
+@media (max-height: 590px) and (orientation: landscape) {
+  section:has(#inputGuide) {
+    padding: 12px 30px;
+  }
+  #page:has(#inputGuide) > small {
+    display: none;
+  }
+  #page:has(#inputGuide) h2 {
+    font-size: 22px;
+    margin: 0 0 2px;
+  }
+  #keyRows {
+    font-size: 12px;
+    gap: 3px 9px;
+  }
+  #keyRows div {
+    padding: 4px 8px;
+  }
+  #page #deviceHint,
+  #swordTips {
+    font-size: 12px;
+    margin: 5px auto;
+    line-height: 1.3;
+  }
+  #page:has(#inputGuide) .actions {
+    margin-top: 5px;
+  }
+  #page:has(#inputGuide) .actions button {
+    padding: 6px 14px;
+  }
+}
+@media (max-width: 800px) {
+  #quickGuide {
+    font-size: 12px;
+    gap: 6px 10px;
+  }
+  #hud header {
+    max-width: 40vw;
+  }
+  nav #helpKeys {
+    padding-inline: 9px;
+  }
+}
+@media (max-width: 630px) {
+  #keyRows div {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+  #keyRows span {
+    text-align: left;
+  }
+  #quickGuide,
+  .touch #quickGuide {
+    font-size: 12px;
+    max-width: 86vw;
+    bottom: 3%;
+  }
+  nav #helpKeys {
+    padding-inline: 8px;
+  }
+  #helpKeys kbd {
+    display: none;
+  }
+  #hud header {
+    max-width: min(44vw, calc(100vw - 264px));
+  }
+  #hud:has(#battle:not([hidden])) header {
+    max-width: 50vw;
+  }
+  #hud header .mark {
+    display: none;
+  }
+  section:has(#inputGuide) {
+    padding: 14px 16px;
+  }
+  #keyRows {
+    font-size: 12px;
+    gap: 4px;
+  }
+}
+@media (max-width: 630px) and (orientation: landscape) {
+  .touch #quickGuide {
+    max-width: 45vw;
+    left: 45%;
+    bottom: 3%;
+  }
+  #hud:has(#trial:not([hidden])) header {
+    display: none;
+  }
+}
+@media (max-width: 370px) {
+  #hud header {
+    max-width: 41vw;
+  }
+  nav #beacon {
+    font-size: 0;
+    gap: 0;
+    padding-inline: 10px;
+  }
+}
+@media (orientation: portrait) and (max-width: 630px) {
+  .touch #quickGuide {
+    left: 50%;
+    bottom: calc(10% + 117px);
+  }
+}
+.touch #quickGuide span:nth-child(3),
+.touch #quickGuide span:last-child {
+  order: 1;
+}

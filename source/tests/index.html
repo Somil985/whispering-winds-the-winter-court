@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Winter Court · Regression tests</title>
+    <style>
+      body {
+        background: #091625;
+        color: #e8f1ff;
+        font: 16px/1.5 system-ui;
+        max-width: 740px;
+        margin: 5vh auto;
+        padding: 0 20px;
+      }
+      h1 {
+        color: #f3cc90;
+        font: 34px Georgia;
+      }
+      .fail {
+        color: #ffa990;
+      }
+      .pass {
+        color: #9fddce;
+      }
+      div {
+        padding: 0.5em;
+        border-bottom: 1px solid #ffffff17;
+        font: 14px/1.6 monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>The Winter Court</h1>
+    <p>
+      Offline regression tests · No game save is read or changed. A missing result means the scripts did
+      not finish loading.
+    </p>
+    <script src="../src/legends.js"></script>
+    <script src="../src/frontier.js"></script>
+    <script src="../src/wildRules.js"></script>
+    <script src="../src/atlasData.js"></script>
+    <script src="../src/story.js"></script>
+    <script src="../src/boards.js"></script>
+    <script src="../src/gardens.js"></script>
+    <script src="../src/brushWeights.js"></script>
+    <script src="../src/rites.js"></script>
+    <script src="../src/opponent.js"></script>
+    <script src="../src/oath.js"></script>
+    <script src="../src/storage.js"></script>
+    <script src="../src/journey.js"></script>
+    <script src="../src/backups.js"></script>
+    <script src="fixtures.js"></script>
+    <script src="suite.js"></script>
+  </body>
+</html>

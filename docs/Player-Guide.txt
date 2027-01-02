@@ -1,0 +1,280 @@
+WHISPERING WINDS
+The Winter Court  /  The Unbound Provinces
+
+
+QUICK START
+
+1. Extract the entire ZIP into one folder.
+2. Open index.html in the main folder to play.
+3. To use the optional guide, open the wiki folder and double-click
+   Whispering-Winds-Wiki.html. You can keep it open in a separate tab.
+
+For the game, use a browser that supports WebGL 2. Chrome or Edge with
+graphics acceleration enabled is recommended. Both the game and the wiki
+open directly in a browser. No installation or local server is required.
+
+
+FIND THE CONTROLS
+
+A short guide appears when you start or resume a journey. Tap Controls
+beside Pause in the top right, or press K even when the mouse is captured.
+Switch between Touch and Keyboard & mouse. Choose Close or press K again
+to return to play. The guide pauses fights and timed trials.
+
+
+FILES IN THE MAIN FOLDER
+
+index.html                         Play the game.
+demo.html                          Choose the game or the wiki.
+README.md                          Read the release overview.
+docs/                              Player and engineering notes.
+wiki/Whispering-Winds-Wiki.html     Browse the offline companion guide.
+source/                            Inspect or rebuild the game.
+
+
+THE WIKI  /  SPOILER WARNING
+
+The wiki contains the full story, dialogue, puzzle answers and all three
+endings. For a spoiler-free first playthrough, use the controls below and
+leave the wiki closed.
+
+To look up a specific crossing, select Search or press / in the wiki.
+You can also browse by province, filter missions and bookmark pages.
+
+  Story and characters    Follow the six chapters, read the dialogue and
+                          see when each character speaks.
+  Missions and atlas      Explore all 60 crossings, side activities,
+                          offerings and trail maps.
+  Puzzle solutions        Step through 68 puzzle rounds and 24 stone
+                          gardens. Bell sequences change on each attempt.
+                          Use Bell notes to record the pattern you hear.
+  Combat and controls     Check sword combos, boss tactics, keyboard
+                          shortcuts and touch controls.
+  Choices and endings     Enter your choices and discovery count to check
+                          which endings are available.
+
+The wiki works offline and does not read or change your game save.
+Its bookmarks are separate from your progress in the game.
+
+
+TRAVEL IN THE UNBOUND PROVINCES
+
+On a new journey, choose any of the first nine seals within your current
+province. Your route is yours to choose. Each seal releases the next
+chapter memory. To challenge the keeper you need all nine. Once you
+have made your choice, cross the gate beyond the keeper.
+
+Older saves resume on the original roads. Outside an encounter, choose
+Pause > Open provinces > Travel. You can switch back the same way.
+Export a backup first. Keep the old save for older versions of the game.
+
+N or the compass opens the regional map. Seals lists story destinations,
+Wilds lists the local wild tale, camps and three challenges, and Finds
+lists optional stops, letters and offerings. Choose Track to place a
+marker. Choose Travel to return to a visited location. M opens the atlas.
+
+Press H or tap the wing button to take off. Steer with your normal movement
+and camera controls. Press H or tap the button again to land. Touch down
+before interacting, fighting or discovering a fast travel location.
+
+A pink star marks a unique wild tale in each province. The six tales
+reward wing colors. Choose a recovered color at a camp. Camps also let
+you rest until the light changes, hear the ferryman and forge equipment.
+Gear applies in open provinces. Each purchase is permanent.
+
+Visit the range for archery, the lake for fishing and the rookery for a
+flight course. Complete all three and listen to the ferryman to recover
+one passenger name. Check Field notes from the map for your best times.
+When all six names are recovered, return to the ferryman.
+
+For a custom brush, draw a mark in Ink bonds. Choose Teach mark, then
+tap the intended symbol. Keep up to four examples per mark. Test brush
+scores six fresh drawings. Forget examples removes your personal strokes.
+
+
+RIVERBOUND PASSAGES AND DUELS
+
+In Echo trials, practice any keeper or one example of each passage.
+Bind one mark before you fight and review the Duel record afterwards.
+Sixfold oath carries your vitality between all six keepers. Leaving the
+run ends it. Only the highest number defeated is saved.
+
+In the story, the 34 puzzle seals each give you a choice. Play the local
+passage or solve both original boards. Either releases a memory.
+You can return later to play the other route. On original roads, touch the
+gold wheel near the start of a Wind gates crossing to begin the run early.
+
+The lost script   Draw the highlighted symbol in one stroke.
+Lantern current   Steer with a finger, mouse, A/D or left/right arrows.
+Silk of the sky   Tap the stars to trace each thread once.
+At the last beat  Parry blue and jump red as the circle closes.
+Twin flames       Match light attacks to blue and heavy attacks to gold.
+Wind gates        Sprint through the golden arches in sequence.
+
+Open the Journal to choose a bond, read your letters or see what each
+keeper has learned. The violet envelope on the map can be tracked like
+an offering. Recover all six letters for an extra scene.
+
+FIND YOUR WAY
+
+On the original roads, the compass rotates with the camera. Select it or
+press N for a larger, north-up map of the current pass. The white arrow shows
+your view. Gold marks the story seal and passage, blue marks an optional
+stop and pink marks an offering. A violet envelope marks a lost letter.
+
+Select a destination in the list to track it. Press G or select Marker to
+show or hide the world marker and distance. The marker starts off. If the
+game has captured your mouse, press Alt to release it.
+
+Tracking returns to the story route when you finish a tracked side activity
+or leave the pass. You always control Ren. The map and marker hide during
+battles, trials and conversations. You can disable either one under
+Settings > Camera.
+
+
+KEYBOARD AND MOUSE
+
+Movement and camera
+  W A S D or arrow keys    Move
+  Hold Shift               Sprint
+  Hold Z                   Walk
+  Space                    Jump
+  Mouse                    Look around
+  V / B                    Rotate the camera
+  Alt                      Release the mouse
+  E                        Interact
+
+Swordplay
+  Left click or F          Light attack
+  Right click or R         Heavy attack
+  Middle click or Tab      Toggle focus during a duel
+  C                        Parry
+  Q                        Dash
+  X                        Use sword art at full resolve
+
+Navigation and menus
+  J                        Journal
+  M                        Atlas
+  G                        Show or hide the marker
+  K                        Show or hide controls
+  N                        Open or close the regional or trail map
+  H                        Glide or land in an open province
+  P or Escape              Pause or close a menu
+
+Story scenes
+  Enter or Space           Advance a line of dialogue
+  P                        Pause or resume a scene
+  Space                    Pause or resume the prologue
+  Escape                   Skip the current scene
+
+Stone gardens
+  Arrow keys               Move the crane
+  Z                        Undo the last move
+
+Click the scene to capture the pointer. If the browser blocks capture,
+drag on the scene to turn the camera. Escape may release the pointer first.
+
+
+TOUCH CONTROLS
+
+Play in landscape mode. Use the left stick to move and push it toward the
+edge to sprint. Swipe the scene to look around. Double-tap the scene to
+toggle focus in a duel. Use the buttons on the right to jump and fight.
+Tap the interaction prompt when it appears.
+
+Some mobile file managers open HTML in a limited preview. If either page
+does not load correctly, open the extracted HTML file in a full browser.
+
+
+ATTIRE AND SWORDPLAY
+
+Open Pause > Attire to choose one of four outfits. Use the arrows to rotate
+Ren in the preview. You can change armor weight and sashes separately.
+
+Quick follow-up attacks favor rising cuts. Later clicks favor downward
+strikes. Try light then heavy for Needle in rain, or light, light, heavy
+for Falling star. A control reminder appears in the lower right during
+boss fights.
+
+The hit counter tracks consecutive hits. The sword trail shifts from white
+to gold over eight hits. A miss, taking damage or going 1.65 seconds
+without a hit resets the counter. Practice outside combat using the Chain
+display.
+
+Try light, heavy, light for Petal return, light, heavy, heavy for
+Thousand folds or heavy, light, heavy for Silent ferry. Evade a direct
+strike at the last moment and hit back within 1.45 seconds for a
+reversal. A successful reversal increases that hit’s damage by 65%.
+
+SAVES AND BACKUPS
+
+The game saves progress in your browser. Keep index.html in the same
+location and use the same browser profile when you return. Private windows,
+clearing site data and blocked local storage can make saves unavailable.
+Leaving or reloading a fight or timed trial restarts that encounter.
+
+To back up progress, open Settings > Save files and export a JSON file.
+To restore progress, open Settings > Save files on the title screen,
+select the backup, review the progress and choose Restore. This replaces
+the active journey in that browser.
+
+Backups include travel, choices, inventory, puzzle progress, letters, your
+active mark and the keepers’ learned responses. Display and sound
+preferences stay on each device.
+
+If you are upgrading an existing copy, export a backup first. Close the game
+and keep a copy of the old HTML elsewhere. Place the new index.html at the
+exact path of the old one. The Winter Court uses the original save key
+winds.court.v1. Your Six Roads save is separate.
+
+
+SOUND, GRAPHICS AND ACCESSIBILITY
+
+The prologue and six ferryman clips have generated voice performances.
+Other dialogue uses
+the browser's English speech voices when available. Some voices require
+an internet connection. Subtitles work without speech. The original
+instrumental duel score is included in the game.
+
+Settings > Graphics
+  During play, check recent frame times and resolution here.
+  Low is the default on touchscreens. Medium is the desktop default.
+  High adds shadow detail and cinematic depth of field. Ultra adds a
+  shadow from a nearby light and more fog samples. Adaptive resolution
+  adjusts the render scale during play. If the game slows down, choose
+  Low, reduce the render scale or disable shadows. Film grain and bloom
+  have separate switches.
+
+Settings > Camera
+  Adjust sensitivity, distance, inversion, cinematic effects and camera
+  shake. You can also change map and marker visibility.
+
+Settings > Audio & access
+  Adjust volume, toggle voices, enable high-contrast subtitles or reduce
+  flashing. Some fire, spell and sword effects remain animated.
+
+
+WORLD AND CINEMA
+
+The journey spans six provinces and 60 passes. The game renders its world
+in real time using WebGL. Fog combines depth samples, particles and
+lighting. Reflections use surface roughness, local highlights and an
+environment map. Masked apparitions appear during dialogue scenes.
+
+
+SOURCE AND LICENSE
+
+The main index.html contains the game code, engine, meshes, textures,
+prologue and battle audio. The wiki is a separate, self-contained page.
+Neither page needs the source folder to run.
+
+The source folder contains the editable game code, original assets,
+layout and bundled engine. To rebuild the game, open a terminal in the
+source folder and run the following command with Python 3.
+
+  python3 rebuild.py
+
+The script uses only the Python standard library. It writes a separate
+source/index.html and leaves the playable copy in the main folder intact.
+
+Three.js is bundled under the MIT license. See source/THREE-LICENSE.txt.
